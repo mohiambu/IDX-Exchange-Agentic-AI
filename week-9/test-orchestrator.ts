@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {classifyIntent} from './intent-classifier';
+for(const [q,expected] of [['Find homes in Irvine',['search']],['Market trends in Irvine',['market']],['Recommend a cozy cabin',['recommend']],['What does DOM mean?',['knowledge']],['Draft an email',['email']],['Find affordable homes in Pasadena and tell me whether prices are rising',['market','search']]] as const){assert.deepEqual(classifyIntent(q),expected);console.log('PASS:',q);}
