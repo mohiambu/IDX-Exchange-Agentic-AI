@@ -1,0 +1,22 @@
+PASS: Mixed query returns listings and market statistics
+PASS: Structured filters retained
+PASS: Follow-up restores filters across separate handler calls
+PASS: User isolation
+PASS: Market-only question does not search
+PASS: Knowledge routing
+PASS: Semantic routing and comp assessment
+PASS: Similar-listing routing uses selected target
+PASS: Market email draft contains body, ID and simulation mode
+PASS: Other sender cannot approve
+PASS: Implicit consent refused
+PASS: Explicit dry-run approval records no actual send
+PASS: Duplicate approval refused
+PASS: Live draft does not call mailer
+PASS: Exact live approval invokes mocked transport once
+PASS: Repeat live approval does not call transport
+PASS: Expired draft cannot be sent
+PASS: Changing dry-run to live requires another draft
+PASS: Cancellation works
+PASS: Transport failure is not retried
+
+20 checks passed (mock services; no actual SMTP, WhatsApp, database, or Gemini calls).
